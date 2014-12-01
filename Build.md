@@ -1,5 +1,5 @@
 1.	Make sure you have all the parts and all the sensors you are going to use.
-2.	The sensors have a notch in one corner. The board has a white dot in one corner of each sensor position. These align.
+2.	The sensors have a notch in one corner. The board has a white dot in one corner of each sensor position. These align.![notch and dot](https://drive.google.com/open?id=0BzEDNRd0UDDRYW4xR1JkV0YxMXM&authuser=0)
 3.	If building with fewer than 6 sensors the best practice is to use the two sensor locations on the left (1 & 4), then the two in the center (2 & 5). This alignment means the screen data and sensors will align. Any other alignment requires custom software adjustments. For reference, the board is marked and the LCD is at the bottom.
 4.	If using solder paste and either a hot plate or toaster oven put a dollop of paste on each pad, position sensors, heat carefully, then let cool. It is easy if you buy a small quantity of paste in a syringe dispenser. It is easy to work with a small tub of paste and a small applicator. YouTube has solder paste videos – check them out. You don't need a solder mask.
 5.	If using a soldering iron work carefully. YouTube has soldering videos – check them out.

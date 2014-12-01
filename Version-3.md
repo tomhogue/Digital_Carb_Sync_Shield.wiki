@@ -1,1 +1,1 @@
-This page will be used to discuss version 3.
+This page will be used to discuss, inform and design version 3.

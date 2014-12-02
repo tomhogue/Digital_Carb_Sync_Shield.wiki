@@ -3,7 +3,7 @@
 3.	With your bike prepared for sync, hook up your tubes to the carbs and the sensors.
 4.	With the bike NOT RUNNING connect the device to the dc power source you are using, or if it is already powered on, press the reset button.
 5.	Wait for the calibration sequence to complete. OPTIONAL: press the reset again to ensure all sensors are warmed up and stable. This is really not needed but looks important.
-6.	It is normal for the calibration to set the sensor readout within a point or two of each other. If all sensors are reading the same that means someone did a really good job soldering it all together and everything is in ideal condition. For the rest of us, just note the relative settings when the bike is off. Carb Sync Shield is designed to be forgiving to build quality.
+6.	It is normal for the calibration to set the sensor readout within a point or two of each other. If all sensors are reading the same that means someone did a really good job soldering it all together and everything is in ideal condition. For the rest of us, just note the relative settings when the bike is off. The Digital Carb Sync Shield is designed to be forgiving to build quality.
 7.	START THE BIKE.
 8.	Follow the bike's owners manual to adjust the carbs.
 9.	Get the readings as close to each other as you can. A few points difference is fine. The sensors are more accurate than needed.

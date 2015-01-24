@@ -1,4 +1,4 @@
-Carb Sync build instructions
+Carb Sync V2 build instructions
 1. Make sure you have all the parts and all the sensors you are going to use. The sensors have a notch in one corner. The board has a white dot near a corner of every pad. These align.
 2. If building with fewer than 6 sensors use the two sensor locations on the left (1 & 4), then the two in the center (2 & 5). This aligns screen data and the sensors. Any other alignment requires custom software adjustments. For reference, the board is marked and the LCD is at the bottom.
 3. If using solder paste and either a hot plate or toaster oven put a dollop of paste on each pad, position sensors, heat carefully, then let cool. It is easy if you buy a small quantity of paste in a syringe dispenser. It is also easy to work with a small tub of paste and a small applicator. YouTube has solder paste videos – check them out. You don't need a solder mask. It is highly recommended to use one of the solder paste methods on the sensors if you are new to soldering or don't have a decent soldering iron. 

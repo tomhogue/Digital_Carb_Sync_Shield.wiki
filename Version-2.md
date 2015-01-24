@@ -1,1 +1,1 @@
-This page will be used to guide version 2 to final.
+The version 2 board and software have been finalized.
